@@ -1,0 +1,7 @@
+OFFICIAL PHARMACY INVOICE
+Invoice No: 1
+Date: 2025-12-31T21:28:26.753462600
+------------------
+Brufen x30 = $1065.0
+------------------
+TOTAL PAID: $1065.0

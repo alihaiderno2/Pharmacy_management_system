@@ -1,0 +1,9 @@
+==== DETAILED PHARMACY RECEIPT ====
+Invoice ID: 1
+Date: 2025-12-31 21:51:53
+------------------------------------------
+Item            Category   Qty   Subtotal  
+Disprin 52mg    Tablet     10    $190.00    
+------------------------------------------
+TOTAL AMOUNT PAID: $190.00
+==========================================
